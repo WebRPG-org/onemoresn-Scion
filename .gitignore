@@ -1,0 +1,5 @@
+save/
+*.log
+Thumbs.db
+.DS_Store
+_update_ruso_event.ps1
