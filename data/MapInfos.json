@@ -1,6 +1,6 @@
 [
 null,
-{"id":1,"expanded":true,"name":"Skylark","order":2,"parentId":0,"scrollX":1084,"scrollY":1764},
+{"id":1,"expanded":true,"name":"Skylark","order":2,"parentId":0,"scrollX":1084,"scrollY":849.3333333333334},
 {"id":2,"expanded":true,"name":"Mission 1","order":3,"parentId":1,"scrollX":1084,"scrollY":636,"quick":false},
 {"id":3,"expanded":false,"name":"Voltex F2","order":4,"parentId":2,"scrollX":0,"scrollY":0,"quick":false},
 {"id":4,"expanded":false,"name":"Voltex F3","order":5,"parentId":2,"scrollX":0,"scrollY":0,"quick":false},
