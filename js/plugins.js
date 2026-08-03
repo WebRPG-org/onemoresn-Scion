@@ -3,5 +3,5 @@
 var $plugins =
 [
 {"name":"FitToScreen","status":true,"description":"Scales the game to fit the device: maximizes the window and stretches the canvas.","parameters":{"Maximize":"true","Fullscreen":"false"}},
-{"name":"LanceRusoTTS","status":true,"description":"No-key TTS using local voice clips with per-speaker distinct playback.","parameters":{"Enabled":"true","Mode":"audiopack","TargetSpeakers":"*","AudioPackFolder":"audio/tts","FallbackLanceVoice":"David","FallbackRusoVoice":"Mark","Lang":"en-US","Rate":"1","Pitch":"1","Volume":"1"}}
+{"name":"LanceRusoTTS","status":true,"description":"No-key TTS using local voice clips with per-speaker distinct playback.","parameters":{"Enabled":"true","Mode":"audiopack","TargetSpeakers":"Lance,Ruso,Blake","AudioPackFolder":"audio/tts","FallbackLanceVoice":"David","FallbackRusoVoice":"Mark","Lang":"en-US","Rate":"1","Pitch":"1","Volume":"1"}}
 ];

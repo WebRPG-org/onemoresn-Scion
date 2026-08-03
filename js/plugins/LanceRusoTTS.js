@@ -72,7 +72,7 @@
  *
  * TargetSpeakers:
  * - "*" = speak all speakers
- * - "Lance,Ruso" = only those names
+ * - "Lance,Ruso,Blake" = only those names
  *
  * Audio pack layout expected by this plugin:
  *   audio/tts/<SpeakerNameSanitized>/<lineId>.mp3
@@ -89,7 +89,7 @@
 
     const enabled = String(params.Enabled || "true").toLowerCase() === "true";
     const mode = String(params.Mode || "audiopack").trim().toLowerCase();
-    const targets = String(params.TargetSpeakers || "Lance,Ruso")
+    const targets = String(params.TargetSpeakers || "Lance,Ruso,Blake")
         .split(",")
         .map(s => s.trim().toLowerCase())
         .filter(Boolean);
